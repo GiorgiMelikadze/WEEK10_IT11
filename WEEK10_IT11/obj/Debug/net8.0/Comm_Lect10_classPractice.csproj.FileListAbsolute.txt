@@ -1,0 +1,21 @@
+D:\Giorgi_Melikadze\C#_practice\COMMSCHOOL\VS Homeworks (from Week5 on)\WEEK10_IT11\WEEK10_IT11\bin\Debug\net8.0\Comm_Lect10_classPractice.exe
+D:\Giorgi_Melikadze\C#_practice\COMMSCHOOL\VS Homeworks (from Week5 on)\WEEK10_IT11\WEEK10_IT11\bin\Debug\net8.0\Comm_Lect10_classPractice.deps.json
+D:\Giorgi_Melikadze\C#_practice\COMMSCHOOL\VS Homeworks (from Week5 on)\WEEK10_IT11\WEEK10_IT11\bin\Debug\net8.0\Comm_Lect10_classPractice.runtimeconfig.json
+D:\Giorgi_Melikadze\C#_practice\COMMSCHOOL\VS Homeworks (from Week5 on)\WEEK10_IT11\WEEK10_IT11\bin\Debug\net8.0\Comm_Lect10_classPractice.dll
+D:\Giorgi_Melikadze\C#_practice\COMMSCHOOL\VS Homeworks (from Week5 on)\WEEK10_IT11\WEEK10_IT11\bin\Debug\net8.0\Comm_Lect10_classPractice.pdb
+D:\Giorgi_Melikadze\C#_practice\COMMSCHOOL\VS Homeworks (from Week5 on)\WEEK10_IT11\WEEK10_IT11\obj\Debug\net8.0\Comm_Lect10_classPractice.GeneratedMSBuildEditorConfig.editorconfig
+D:\Giorgi_Melikadze\C#_practice\COMMSCHOOL\VS Homeworks (from Week5 on)\WEEK10_IT11\WEEK10_IT11\obj\Debug\net8.0\Comm_Lect10_classPractice.AssemblyInfoInputs.cache
+D:\Giorgi_Melikadze\C#_practice\COMMSCHOOL\VS Homeworks (from Week5 on)\WEEK10_IT11\WEEK10_IT11\obj\Debug\net8.0\Comm_Lect10_classPractice.AssemblyInfo.cs
+D:\Giorgi_Melikadze\C#_practice\COMMSCHOOL\VS Homeworks (from Week5 on)\WEEK10_IT11\WEEK10_IT11\obj\Debug\net8.0\Comm_Lect10_classPractice.csproj.CoreCompileInputs.cache
+D:\Giorgi_Melikadze\C#_practice\COMMSCHOOL\VS Homeworks (from Week5 on)\WEEK10_IT11\WEEK10_IT11\obj\Debug\net8.0\Comm_Lect10_classPractice.dll
+D:\Giorgi_Melikadze\C#_practice\COMMSCHOOL\VS Homeworks (from Week5 on)\WEEK10_IT11\WEEK10_IT11\obj\Debug\net8.0\refint\Comm_Lect10_classPractice.dll
+D:\Giorgi_Melikadze\C#_practice\COMMSCHOOL\VS Homeworks (from Week5 on)\WEEK10_IT11\WEEK10_IT11\obj\Debug\net8.0\Comm_Lect10_classPractice.pdb
+D:\Giorgi_Melikadze\C#_practice\COMMSCHOOL\VS Homeworks (from Week5 on)\WEEK10_IT11\WEEK10_IT11\obj\Debug\net8.0\Comm_Lect10_classPractice.genruntimeconfig.cache
+D:\Giorgi_Melikadze\C#_practice\COMMSCHOOL\VS Homeworks (from Week5 on)\WEEK10_IT11\WEEK10_IT11\obj\Debug\net8.0\ref\Comm_Lect10_classPractice.dll
+C:\Users\giorg\OneDrive\Desktop\COMMSCHOOL\WEEK10_IT11\WEEK10_IT11\obj\Debug\net8.0\Comm_Lect10_classPractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\giorg\OneDrive\Desktop\COMMSCHOOL\WEEK10_IT11\WEEK10_IT11\obj\Debug\net8.0\Comm_Lect10_classPractice.AssemblyInfoInputs.cache
+C:\Users\giorg\OneDrive\Desktop\COMMSCHOOL\WEEK10_IT11\WEEK10_IT11\obj\Debug\net8.0\Comm_Lect10_classPractice.AssemblyInfo.cs
+C:\Users\giorg\OneDrive\Desktop\COMMSCHOOL\WEEK10_IT11\WEEK10_IT11\obj\Debug\net8.0\Comm_Lect10_classPractice.csproj.CoreCompileInputs.cache
+C:\Users\giorg\OneDrive\Desktop\COMMSCHOOL\WEEK10_IT11\WEEK10_IT11\obj\Debug\net8.0\Comm_Lect10_classPractice.dll
+C:\Users\giorg\OneDrive\Desktop\COMMSCHOOL\WEEK10_IT11\WEEK10_IT11\obj\Debug\net8.0\refint\Comm_Lect10_classPractice.dll
+C:\Users\giorg\OneDrive\Desktop\COMMSCHOOL\WEEK10_IT11\WEEK10_IT11\obj\Debug\net8.0\Comm_Lect10_classPractice.pdb
